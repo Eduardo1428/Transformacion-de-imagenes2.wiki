@@ -24,5 +24,7 @@ El objetivo de estas actividades es el integrar las transformaciones de imagenes
 
 ## Integrantes
 Luis De Los Santos Cadena
+
 Andre Suárez Hernández
+
 Jose Eduardo Muñoz Herrera
