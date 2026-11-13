@@ -23,8 +23,8 @@ El objetivo de estas actividades es el integrar las transformaciones de imágene
 *Interfaz gráfica con el 60% de funcionamiento con las transformaciones mencionadas anteriormente
 
 ## Integrantes
-Luis De Los Santos Cadena
+A01773799 | Luis De Los Santos Cadena
 
-Andre Suárez Hernández
+A01736561 | Andre Suárez Hernández
 
-Jose Eduardo Muñoz Herrera
+A01739517 | Jose Eduardo Muñoz Herrera
